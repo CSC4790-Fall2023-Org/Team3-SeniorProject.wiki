@@ -1,5 +1,7 @@
 # Team 3 Wiki
 
+# Project Abstract
+
 ## Velocity
 
 
