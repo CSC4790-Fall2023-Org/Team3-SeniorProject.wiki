@@ -7,5 +7,5 @@ As one of our project concepts, we plan to make use of the department’s unique
 ## Velocity
 
 ## Release 2 Artifacts
-(./images/"Escape Room Diagram.jpg")
+(./images/Escape-Room-Diagram.jpg\)
 ### Wireframe
