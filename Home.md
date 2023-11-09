@@ -1,10 +1,14 @@
 # Team 3 Wiki
 https://trello.com/b/2kscbv2A/team-3-vr-escape-room
 ## Project Abstract
-As one of our project concepts, we plan to make use of the department’s unique virtual reality tools and personnel. We plan to use these tools to create a unique application that users can turn on and experience in a quick and easy way. The application that we plan to create, at this point in time, is a 3-dimensional game-like application that allows its users to traverse around an arena-like map at will in order to solve a puzzle or escape a maze. We have also discussed the possibility of excluding all player interaction from the application and instead opting for a graphical experience, such as a simulated roller coaster or ride of some description, but we won’t know which option we’ll go with until we have researched the cave and its possibilities as they relate to the scope and constraints of our project. 
+In our project, we are using Villanova’s CAVE Automatic Virtual Environment (CAVE) with the help of Dr. Klassner and Andrew Grace. We are using these tools to create a unique application that users can turn on and experience in a quick and easy way. The application that we plan to create is a 3-dimensional game-like application that allows its users to traverse around a room to solve puzzles with the goal of escaping.  In this project, we are using Vizard 7, a Python-based engine that allows us to create an immersive and interactable environment for the user to experience.
 ## How to Run Our Project
-
+1) Download Vizard 7 https://www.worldviz.com/releases/vizard-7
+2) download the files from the GitHub
+3) Run EscapeRoom.py
+4) try to escape
 ## Velocity
+10 story points per week
 
 ## Release 2 Artifacts
 ![Alt Text](./Images/Escape-Room-Diagram.jpeg "Escape Room Diagram")
