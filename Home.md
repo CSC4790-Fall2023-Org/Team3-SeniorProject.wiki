@@ -12,4 +12,33 @@ In our project, we are using Villanova’s CAVE Automatic Virtual Environment (C
 
 ## Release 2 Artifacts
 ![Alt Text](./Images/Escape-Room-Diagram.jpeg "Escape Room Diagram")
+
+## Testing
+|Test|Passing or Failing|
+|:--:|:----------------:|
+|Collision of an object that is picked up and an object in the scene|Failing - causes the program to crash|
+|Knapsack problem|Passing|
+|Logic gate problem|Failing|
+|For loop problem|Passing|
+|Door opening after all problems are solved|Failing - super laggy|
+|Ability to keep objects in the room|Failing|
+|Interaction ball changes colors when it is able to pick up an object|Failing|
+|Movement in the room|Passing|
+|Ability to pick up objects|Passing|
+|Gravity on objects|Passing|
+
+### Alpha Testing Results/feedback
+- Controls are not very intuitive regarding the ball and the joystick movement
+- Crashes very easily when the objects collide when items are put inside other items and lag
+- Instructions aren’t very clear and it was hard for people to find where to put the code blocks - make the slots on the wall more prominent
+- Can’t click on the boxes to show weights and values – addressed by adding posters to the wall
+- Need to add reset buttons or stop things from falling through the wall or have objects teleport back into the room if they fall out of it
+- Look into getting sharper less blurry textures on objects in the room
+- Add collisions to the chest in the back right corner
+- I don’t think people would be able to find where the colored knapsack cubes are supposed to go for the solution if there was no pink cube sitting on the table initially (which there won't be) so maybe putting the poster with the weights and values or just the values and floating the weights above the textures.
+- Have the dot change color when you are able to pick up an object
+- Stop the dot from going through the floor and walls
+
+
+
 ### Wireframe
