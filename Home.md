@@ -27,7 +27,8 @@ In our project, we are using Villanova’s CAVE Automatic Virtual Environment (C
 |Ability to pick up objects|Passing|
 |Gravity on objects|Passing|
 
-### Alpha Testing Results/feedback
+## Alpha Testing Results/feedback
+We had seven students and one faculty member volunteer twenty minutes of their time t0 alpha test our application in the CAVE.  During this time they were able to interact with the current release of our project while we were there to guiding them along so that we can test and gather feedback about our project. The feedback we gathered is listed below:
 - Controls are not very intuitive regarding the ball and the joystick movement
 - Crashes very easily when the objects collide when items are put inside other items and lag
 - Instructions aren’t very clear and it was hard for people to find where to put the code blocks - make the slots on the wall more prominent
