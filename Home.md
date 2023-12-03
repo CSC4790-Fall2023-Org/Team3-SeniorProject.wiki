@@ -18,9 +18,9 @@ In our project, we are using Villanova’s CAVE Automatic Virtual Environment (C
 |:--:|:----------------:|
 |Collision of an object that is picked up and an object in the scene|Failing - causes the program to crash|
 |Knapsack problem|Passing|
-|Logic gate problem|Failing|
+|Logic gate problem|Passing|
 |For loop problem|Passing|
-|Door opening after all problems are solved|Failing - super laggy|
+|Door opening after all problems are solved|Passing|
 |Ability to keep objects in the room|Failing|
 |Interaction ball changes colors when it is able to pick up an object|Failing|
 |Movement in the room|Passing|
