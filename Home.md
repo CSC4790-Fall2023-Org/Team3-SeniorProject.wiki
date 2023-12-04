@@ -16,12 +16,12 @@ In our project, we are using Villanova’s CAVE Automatic Virtual Environment (C
 ## Testing
 |Test|Passing or Failing|
 |:--:|:----------------:|
-|Collision of an object that is picked up and an object in the scene|Failing - causes the program to crash|
+|Collision of an object that is picked up and an object in the scene|Passing we just allow the user to pick up multiple objects at once|
 |Knapsack problem|Passing|
 |Logic gate problem|Passing|
 |For loop problem|Passing|
 |Door opening after all problems are solved|Passing|
-|Ability to keep objects in the room|Failing|
+|Ability to keep objects in the room|Passing|
 |Interaction ball changes colors when it is able to pick up an object|Failing|
 |Movement in the room|Passing|
 |Ability to pick up objects|Passing|
