@@ -39,7 +39,3 @@ We had seven students and one faculty member volunteer twenty minutes of their t
 - I don’t think people would be able to find where the colored knapsack cubes are supposed to go for the solution if there was no pink cube sitting on the table initially (which there won't be) so maybe putting the poster with the weights and values or just the values and floating the weights above the textures.
 - Have the dot change color when you are able to pick up an object
 - Stop the dot from going through the floor and walls
-
-
-
-### Wireframe
